@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 32" width="780" height="32" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="lineL" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="332" y2="0">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0" />
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="lineR" gradientUnits="userSpaceOnUse" x1="448" y1="0" x2="760" y2="0">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.8" />
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0" />
+    </linearGradient>
+    <path id="maple" d="M 0,-11 L 1.6,-6.8 L 4.1,-7.8 L 3.2,-4.6 L 8.8,-6 L 6.6,-2.4 L 10,0.2 L 5.6,2.1 L 6.5,4.6 L 1.8,3.6 L 0.7,6.8 L 1.2,11.5 L -0.3,11.5 L -0.7,6.8 L -1.8,3.6 L -6.5,4.6 L -5.6,2.1 L -10,0.2 L -6.6,-2.4 L -8.8,-6 L -3.2,-4.6 L -4.1,-7.8 L -1.6,-6.8 Z" />
+    <path id="oval" d="M0,-8 C4.5,-4.5 5.5,2 0,8 C-5.5,2 -4.5,-4.5 0,-8 Z" />
+  </defs>
+
+  <rect x="20" y="15.2" width="312" height="1.6" rx="0.8" fill="url(#lineL)" />
+  <rect x="448" y="15.2" width="312" height="1.6" rx="0.8" fill="url(#lineR)" />
+
+  <use href="#oval" transform="translate(358, 16) rotate(-35)" fill="#EAB308" opacity="0.92" />
+  <use href="#maple" transform="translate(390, 16)" fill="#EA580C" opacity="0.96" />
+  <use href="#oval" transform="translate(422, 16) rotate(35)" fill="#DC2626" opacity="0.92" />
+</svg>

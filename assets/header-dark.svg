@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 206" width="780" height="206" role="img" aria-label="Howdy, Would You Mind For A Break? :D — Nell's Autumn Profile Banner">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D130E" />
+      <stop offset="55%" stop-color="#2B1B12" />
+      <stop offset="100%" stop-color="#3B2316" />
+    </linearGradient>
+    <linearGradient id="hillDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3A1A" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#9A4519" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="mugBodyDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+    <path id="mapleLeaf" d="M 0,-15 L 2.2,-9.2 L 5.6,-10.5 L 4.4,-6.2 L 12,-8.2 L 9,-3.2 L 13.5,0.2 L 7.6,2.8 L 8.8,6.2 L 2.4,4.8 L 0.9,9.2 L 1.6,15.5 L -0.4,15.5 L -0.9,9.2 L -2.4,4.8 L -8.8,6.2 L -7.6,2.8 L -13.5,0.2 L -9,-3.2 L -12,-8.2 L -4.4,-6.2 L -5.6,-10.5 L -2.2,-9.2 Z" />
+    <path id="ovalLeaf" d="M0,-13 C7,-7 9,3 0,13 C-9,3 -7,-7 0,-13 Z" />
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      fill: #FEF3C7;
+      letter-spacing: -0.2px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      fill: #E6B89C;
+    }
+    .chip-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #FDBA74;
+    }
+    .steam-1 { animation: steamRise 3.8s ease-in-out infinite; }
+    .steam-2 { animation: steamRise 4.4s ease-in-out 0.8s infinite; }
+    .steam-3 { animation: steamRise 4.0s ease-in-out 1.6s infinite; }
+    .leaf-sway-a { animation: leafSwayA 5.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .leaf-sway-b { animation: leafSwayB 6.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+    @keyframes steamRise {
+      0%, 100% { transform: translateY(0px); opacity: 0.7; }
+      50% { transform: translateY(-7px); opacity: 0.25; }
+    }
+    @keyframes leafSwayA {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      50% { transform: translate(4px, 5px) rotate(8deg); }
+    }
+    @keyframes leafSwayB {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      50% { transform: translate(-4px, 5px) rotate(-8deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .steam-1, .steam-2, .steam-3, .leaf-sway-a, .leaf-sway-b { animation: none; }
+    }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="8" y="8" width="764" height="190" rx="18" fill="url(#bgDark)" stroke="#6B3F23" stroke-width="1.5" />
+
+  <!-- Subtle Autumn Hills -->
+  <path d="M9,154 C155,124 295,178 468,148 C602,124 688,163 771,142 L771,180 C771,190 763,197 753,197 L27,197 C17,197 9,190 9,180 Z" fill="url(#hillDark)" />
+
+  <!-- Accent Autumn Leaves (Strictly x >= 605, safely clear of title text) -->
+  <g class="leaf-sway-a">
+    <use href="#mapleLeaf" transform="translate(618, 34) scale(0.9) rotate(-18)" fill="#F59E0B" opacity="0.92" />
+  </g>
+  <g class="leaf-sway-b">
+    <use href="#ovalLeaf" transform="translate(612, 114) scale(0.85) rotate(28)" fill="#EA580C" opacity="0.86" />
+    <path d="M612,104 L612,124" transform="rotate(28 612 114)" stroke="#FEF3C7" stroke-width="1.2" opacity="0.55" />
+  </g>
+  <g class="leaf-sway-a">
+    <use href="#mapleLeaf" transform="translate(738, 40) scale(0.8) rotate(22)" fill="#DC2626" opacity="0.9" />
+  </g>
+  <g class="leaf-sway-b">
+    <use href="#ovalLeaf" transform="translate(606, 162) scale(0.76) rotate(-32)" fill="#FBBF24" opacity="0.88" />
+  </g>
+  <g class="leaf-sway-a">
+    <use href="#mapleLeaf" transform="translate(736, 162) scale(0.75) rotate(-14)" fill="#F59E0B" opacity="0.84" />
+  </g>
+  <circle cx="628" cy="142" r="2.5" fill="#F87171" opacity="0.45" />
+  <circle cx="750" cy="104" r="3" fill="#FB923C" opacity="0.45" />
+
+  <!-- Cozy Steaming Mug (Right) -->
+  <g transform="translate(636, 58)">
+    <!-- Steam -->
+    <path class="steam-1" d="M26,22 C20,12 31,5 25,-6" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" />
+    <path class="steam-2" d="M43,20 C37,9 49,2 42,-10" fill="none" stroke="#FB923C" stroke-width="2.5" stroke-linecap="round" />
+    <path class="steam-3" d="M60,23 C54,14 65,6 59,-4" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Saucer -->
+    <ellipse cx="44" cy="94" rx="46" ry="9" fill="#5C3620" />
+    <ellipse cx="44" cy="92" rx="41" ry="6.5" fill="#FDE68A" stroke="#C27848" stroke-width="1" />
+
+    <!-- Handle -->
+    <path d="M76,43 C96,43 96,74 74,74" fill="none" stroke="#9A3412" stroke-width="7" stroke-linecap="round" />
+    <path d="M76,43 C96,43 96,74 74,74" fill="none" stroke="#EA580C" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Mug Body -->
+    <path d="M12,35 L76,35 L72,78 C71,87 60,91 44,91 C28,91 17,87 16,78 Z" fill="url(#mugBodyDark)" />
+    <!-- Mug Rim & Coffee -->
+    <ellipse cx="44" cy="35" rx="32" ry="8" fill="#FEF3C7" stroke="#EA580C" stroke-width="1.5" />
+    <ellipse cx="44" cy="36" rx="26" ry="5.5" fill="#431A09" />
+    <ellipse cx="38" cy="35.5" rx="8" ry="1.8" fill="#924A2A" opacity="0.65" />
+
+    <!-- Tiny Leaf Emblem on Mug -->
+    <use href="#mapleLeaf" transform="translate(44, 62) scale(0.85)" fill="#FEF3C7" opacity="0.96" />
+  </g>
+
+  <!-- Main Text -->
+  <text x="38" y="76" class="title">Howdy, Would You Mind For A Break? :D</text>
+  <text x="38" y="108" class="subtitle">Nell  &#8226;  Code, Caffeine &amp; Autumn Leaves  &#8226;  Indonesia</text>
+
+  <!-- Monospace Status Chip -->
+  <g transform="translate(38, 130)">
+    <rect x="0" y="0" width="188" height="34" rx="17" fill="#3C2214" stroke="#924B22" stroke-width="1.2" />
+    <use href="#mapleLeaf" transform="translate(22, 17) scale(0.62) rotate(-12)" fill="#FB923C" />
+    <text x="38" y="21.5" class="chip-text">~/learning/rust</text>
+  </g>
+</svg>
