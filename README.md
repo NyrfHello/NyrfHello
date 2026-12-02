@@ -11,7 +11,7 @@
 </div>
 <h1 align="center">𝓗𝓸𝔀𝓭𝔂, 𝓜𝓲𝓷𝓭 𝓨𝓸𝓾 𝓕𝓸𝓻 𝓐 𝓑𝓻𝓮𝓪𝓴?</h1>
 
-<img data-importer="image" align="right" height="160" src="https://i.pinimg.com/736x/53/92/96/539296b68ac22454ccd8a3f6a866ec0e.jpg"  />
+<img data-importer="image" align="right" height="200" src="https://i.pinimg.com/736x/53/92/96/539296b68ac22454ccd8a3f6a866ec0e.jpg"  />
 <ul>
   <li> You may call me by Nell (✦‿✦)</li>
   <li> I'm based in Somewhere, Indonesia</li>
