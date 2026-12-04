@@ -62,7 +62,7 @@
   <img src="https://skillicons.dev/icons?i=css" height="45" alt="css logo"  />
 </div>
 
-<h2 align="center">[ ~ 🍂 &gt; 𝔨𝔬𝔬𝔩𝔰 &lt; 🍂 ~ ]</h2>
+<h2 align="center">[ ~ 🍂 &gt; t𝔬𝔬𝔩𝔰 &lt; 🍂 ~ ]</h2>
 
 <div align="center">
   <img width="24" />
