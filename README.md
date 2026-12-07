@@ -40,8 +40,6 @@
   <img width="30" />
   <img src="https://skillicons.dev/icons?i=python" height="50" alt="py logo"  />
   <img width="30" />
-  <img src="https://skillicons.dev/icons?i=java" height="50" alt="java logo"  />
-  <img width="30" />
   <img src="https://skillicons.dev/icons?i=php" height="50" alt="php logo"  />
   <img width="30" />
   <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
@@ -73,8 +71,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/git/git-original.svg" height="38" alt="git logo"  />
   <img width="24" />
   <img src="https://skillicons.dev/icons?i=discord" height="40" alt="discord logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=obsidian" height="40" alt="obsidian logo"  />
   <img width="24" />
 </div>
 
