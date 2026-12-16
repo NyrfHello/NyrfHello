@@ -11,9 +11,11 @@
 </div>
 <h1 align="center">𝓗𝓸𝔀𝓭𝔂, 𝓜𝓲𝓷𝓭 𝓨𝓸𝓾 𝓕𝓸𝓻 𝓐 𝓑𝓻𝓮𝓪𝓴?</h1>
 
+<h6 align="center">“Twenty years from now you will be more disappointed by the things that you didn’t do than by the ones you did do. So throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover.” – Mark Twain</h6>
+
 <img data-importer="image" align="right" height="200" src="https://i.pinimg.com/736x/53/92/96/539296b68ac22454ccd8a3f6a866ec0e.jpg"  />
 <ul>
-  <li> You may call me by Nell (✦‿✦)</li>
+  <li> Hello! you may call me by Nell (✦‿✦)</li>
   <li> I'm based in Somewhere, Indonesia</li>
   <!-- <li> Check out my portfolio: <a href="http://www.nelyrf.com">www.nelyrf.com (currently on maintenance)</a></li> --> 
   <li> Portfolio currently being reworked solemnly by myself</a></li>
