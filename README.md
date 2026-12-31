@@ -32,34 +32,35 @@
 <h2 align="center"> [ > 🍁 -&gt; 𝖑𝖆𝖓𝖌𝖚𝖆𝖌𝖊𝖘 &lt;- 🍁 < ]</h2>
 
 <div align="center">
-<div data-importer="techs" align="center">
-   
-  <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=rust" height="50" alt="rust logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=python" height="50" alt="py logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=php" height="50" alt="php logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
-</div>
+  <h4 align="center">&gt; 𝖒𝖆𝖎𝖓 : 𝔱𝔶𝔭𝔢𝔰𝔠𝔯𝔦𝔭𝔱 &lt;</h4>
+  <div data-importer="techs" align="center">
+    <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="typescript logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="javascript logo" />
+  </div>
 
-<h4 align="center"> &gt; 𝖑𝖆𝖓𝖌𝖚𝖆𝖌𝖊𝖘 : 𝔣𝔞𝔪𝔦𝔩𝔦𝔞𝔯 &lt;</h4>
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="cplusplus logo"  />
-  <img width="30" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="47" alt="cs logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=kotlin" height="45" alt="kotlin logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=go" height="45" alt="golang logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=html" height="45" alt="html logo"  />
-  <img width="30" />
-  <img src="https://skillicons.dev/icons?i=css" height="45" alt="css logo"  />
+  <h4 align="center">&gt; 𝖑𝖆𝖓𝖌𝖚𝖆𝖌𝖊𝖘 : 𝔢𝔵𝔱𝔯𝔞𝔰 / 𝔣𝔞𝔪𝔦𝔩𝔦𝔞𝔯 &lt;</h4>
+  <div align="center">
+    <img src="https://skillicons.dev/icons?i=rust" width="42" height="42" align="middle" alt="rust logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=python" width="42" height="42" align="middle" alt="python logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=php" width="42" height="42" align="middle" alt="php logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=mysql" width="42" height="42" align="middle" alt="mysql logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;<b>/</b>&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" align="middle" alt="cplusplus logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=cs" width="42" height="42" align="middle" alt="cs logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=kotlin" width="42" height="42" align="middle" alt="kotlin logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=go" width="42" height="42" align="middle" alt="golang logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=html" width="42" height="42" align="middle" alt="html logo" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=css" width="42" height="42" align="middle" alt="css logo" />
+  </div>
 </div>
 
 <h2 align="center">[ ~ 🍂 &gt; t𝔬𝔬𝔩𝔰 &lt; 🍂 ~ ]</h2>
